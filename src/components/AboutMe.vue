@@ -15,7 +15,7 @@
                         <ul class="space-y-3 text-lg">
                             <li class="flex items-center gap-4">
                                 <span class="block w-1.5 h-1.5 rounded-full bg-primary"></span>
-                                <p class="text-gray-400 group pointer-events-none">Age : <span class="ml-2 text-white">21 Years</span> </p>
+                                <p class="text-gray-400 group pointer-events-none">Age : <span class="ml-2 text-white">22 Years</span> </p>
                             </li>
                             <li class="flex items-center gap-4">
                                 <span class="block w-1.5 h-1.5 rounded-full bg-primary"></span>                                
